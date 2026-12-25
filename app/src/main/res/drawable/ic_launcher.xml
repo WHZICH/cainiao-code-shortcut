@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 橙色圆角底 -->
+    <path
+        android:fillColor="#FF6A00"
+        android:pathData="M24,0L84,0A24,24 0,0 1,108 24L108,84A24,24 0,0 1,84 108L24,108A24,24 0,0 1,0 84L0,24A24,24 0,0 1,24 0Z" />
+
+    <!-- 白色卡片 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,28L86,28A6,6 0,0 1,92 34L92,74A6,6 0,0 1,86 80L22,80A6,6 0,0 1,16 74L16,34A6,6 0,0 1,22 28Z" />
+
+    <!-- 条码竖线 -->
+    <path
+        android:fillColor="#1F1F1F"
+        android:pathData="M24,36h4v28h-4z M32,36h2v28h-2z M38,36h6v28h-6z M48,36h2v28h-2z M54,36h4v28h-4z M62,36h2v28h-2z M68,36h6v28h-6z M78,36h2v28h-2z M84,36h4v28h-4z" />
+
+    <!-- 卡片下方数字条 -->
+    <path
+        android:fillColor="#FFB380"
+        android:pathData="M30,68h48v4h-48z" />
+</vector>
